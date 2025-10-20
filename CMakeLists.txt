@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.13)
+set(cmake_cxx_standard 17)
+project(main)
+include_directories(${CMAKE_SOURCE_DIR}/include)
+file(GLOB SOURCES src/*.cpp)
+add_executable(main ${SOURCES} src/main.cpp)
