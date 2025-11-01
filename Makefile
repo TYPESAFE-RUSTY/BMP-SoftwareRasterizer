@@ -1,7 +1,7 @@
 all : compile_debug run_debug
 
 compile_debug : 
-	cmake -D CMAKE_CXX_COMPILER=clang++ -G Ninja -B build/ -S . & cd build & Ninja
+	cmake -D CMAKE_CXX_COMPILER=clang++ -D CMAKE_LINKER_TYPE=LLD -G Ninja -B out/ -S . & cd out & Ninja
 
 run_debug : 
-	./build/main.exe
+	./out/main.exe

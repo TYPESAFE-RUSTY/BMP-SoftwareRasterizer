@@ -1,13 +1,30 @@
-# Readme
+# 💻 Software Rasterizer
+
+A **Software Rasterizer** that performs **perspective projection** on meshes and renders the final scene to a **BMP file**.
+
+---
+
+## 🛠️ Easy Build
+
+If **ninja**, **clang**, **make**, and **cmake** are installed on your system, you can build the project by simply running:
+
+```sh
+> make
+```
+
+Otherwise, please use Visual Studio or a standard make process to build and run the project.
 
 ## Todo
 
-- [ ] vec3 class
-- [ ] save to bmp file format
-- [ ] shift of origin
-- [ ] draw lines
-- [ ] vertex buffers
-- [ ] vertes shader (orthographic projection)
-- [ ] filling triangles
-- [ ] fragment shaders
-- [ ] final display scene!!!
+- [x] vec3 class
+- [x] save to bmp file format
+- [x] shift of origin
+- [x] vertex buffers
+- [x] vertes shader (perspective projection)
+- [x] draw lines
+- [x] filling triangles
+- [x] fragment shaders
+- [x] read obj files
+- [x] convert obj files to mesh class
+- [x] implement depth buffer
+- [x] final display scene!!!
