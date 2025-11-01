@@ -14,6 +14,12 @@ If **ninja**, **clang**, **make**, and **cmake** are installed on your system, y
 
 Otherwise, please use Visual Studio or a standard make process to build and run the project.
 
+## Renders
+
+![Terrain](./renders/high_res/terrain.bmp)
+![suzanne](./renders/high_res/monkey.bmp)
+![rx7](./renders/high_res/rx7.bmp)
+
 ## Todo
 
 - [x] vec3 class
